@@ -1,6 +1,12 @@
-.dropdownMenu {
-    box-shadow: none;
-    min-width: 200px;
+.dropdownName {
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.dropdownEmail {
+    font-weight: 300;
+    font-size: 13px;
+    margin-bottom: 10px;
 }
 
 .dropdownInner {
@@ -12,17 +18,6 @@
     margin-top: -12px;
     box-shadow: 2px 2px 8px #e4e4e4;
     color: black;
-}
-
-.dropdownName {
-    font-weight: 400;
-    font-size: 15px;
-}
-
-.dropdownEmail {
-    font-weight: 300;
-    font-size: 13px;
-    margin-bottom: 10px;
 }
 
 .dropdownLogout {
@@ -37,6 +32,11 @@
 
 .dropdownLogoutText {
     margin-left: 10px;
+}
+
+.dropdownMenu {
+    box-shadow: none;
+    min-width: 200px;
 }
 
 .header {
