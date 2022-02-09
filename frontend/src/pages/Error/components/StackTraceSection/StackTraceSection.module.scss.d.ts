@@ -1,4 +1,5 @@
 export const alert: string;
+export const codeBlock: string;
 export const editor: string;
 export const functionName: string;
 export const lineNumber: string;
