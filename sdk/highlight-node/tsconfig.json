@@ -15,6 +15,5 @@
 		"jsx": "react",
 		"types": ["node", "jest"]
 	},
-	"include": ["src"],
-	"references": [{ "path": "../../rrweb/packages/rrweb" }]
+	"include": ["src"]
 }
