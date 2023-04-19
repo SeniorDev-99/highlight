@@ -1,24 +1,28 @@
+import logrocketlogofull from '../../public/images/logrocketlogofull.png'
+import logrocketlogosmall from '../../public/images/logrocketlogosmall.png'
 import { Competitor } from './competitors'
 
 export const LogRocketSpec: Competitor = {
-	slug: 'highlight-vs-logrocket',
 	name: 'LogRocket',
 	header: 'The Open Source Logrocket Alternative.',
 	subheader:
 		'Pixel-perfect video replay of your frontend web application. Step into the shoes of your users.',
-	subHeader2:
-		'An Open Source, Fullstack Alternative to Logrocket. Get Started for free in minutes.',
+	logoDesktop: logrocketlogofull,
+	logoMobile: logrocketlogosmall,
 	sections: [
 		{
 			title: 'General',
 			rows: [
 				{
 					feature: 'Unlimited Team Members',
+					tooltip:
+						'LogRocket only allows 5 team members on their free plan.',
 					highlight: 1,
 					competitor: 0,
 				},
 				{
 					feature: 'Support Ticket Integrations',
+					tooltip: 'The ability to tickets in a supportive manner!',
 					highlight: 1,
 					competitor: 1,
 				},
