@@ -91,7 +91,7 @@ const DayOne = () => {
 					)}
 				>
 					<Image
-						className="flex object-cover h-[450px] absolute object-center"
+						className="flex object-cover h-[350px] md:h-[450px] absolute bottom-0 object-center"
 						src="/images/launch/week-4/otel.webp"
 						alt=""
 						height="450"
