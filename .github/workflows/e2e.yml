@@ -147,13 +147,13 @@ jobs:
 
             - name: Save database artifacts
               if: failure()
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v6
               with:
                   name: db-dump
                   path: docker/backups/*
 
             - name: Save videos
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v6
               if: failure()
               with:
                   name: cypress-videos
@@ -263,7 +263,7 @@ jobs:
 
             - name: Save database artifacts
               if: failure()
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v6
               with:
                   name: db-dump
                   path: docker/backups/*
