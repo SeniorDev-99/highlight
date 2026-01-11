@@ -54,7 +54,7 @@
 		"hoistingLimits": "workspaces"
 	},
 	"peerDependencies": {
-		"next": ">=13",
+		"next": ">=16",
 		"react": ">=17"
 	},
 	"dependencies": {
@@ -64,7 +64,7 @@
 		"@highlight-run/sourcemap-uploader": "workspace:*",
 		"highlight.run": "workspace:*",
 		"js-cookie": "^3.0.5",
-		"next": ">=13"
+		"next": ">=16"
 	},
 	"devDependencies": {
 		"@cloudflare/workers-types": "^4.20231016.0",
