@@ -1,6 +1,6 @@
 module github.com/highlight-run/highlight/backend
 
-go 1.23.8
+go 1.24.0
 
 replace golang.org/x/crypto => golang.org/x/crypto v0.17.0
 
@@ -43,7 +43,7 @@ require (
 	github.com/go-chi/chi v4.1.2+incompatible
 	github.com/go-oauth2/oauth2/v4 v4.5.2
 	github.com/go-redis/cache/v9 v9.0.0
-	github.com/go-redsync/redsync/v4 v4.12.1
+	github.com/go-redsync/redsync/v4 v4.15.0
 	github.com/go-sourcemap/sourcemap v2.1.3+incompatible
 	github.com/go-test/deep v1.1.0
 	github.com/gofiber/fiber/v2 v2.52.5
@@ -72,7 +72,7 @@ require (
 	github.com/openlyinc/pointy v1.2.1
 	github.com/oschwald/geoip2-golang v1.11.0
 	github.com/pkg/errors v0.9.1
-	github.com/redis/go-redis/v9 v9.5.1
+	github.com/redis/go-redis/v9 v9.17.2
 	github.com/rs/cors v1.11.0
 	github.com/rs/xid v1.5.0
 	github.com/samber/lo v1.39.0
@@ -93,7 +93,7 @@ require (
 	go.opentelemetry.io/otel/trace v1.33.0
 	golang.org/x/mod v0.27.0
 	golang.org/x/oauth2 v0.24.0
-	golang.org/x/sync v0.16.0
+	golang.org/x/sync v0.18.0
 	golang.org/x/text v0.27.0
 	google.golang.org/api v0.185.0
 	gorm.io/driver/postgres v1.5.7
