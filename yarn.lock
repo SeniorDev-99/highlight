@@ -40280,7 +40280,7 @@ __metadata:
     pino-pretty: "npm:^10.3.1"
     postcss: "npm:^8.4.35"
     prettier: "npm:^3.3.3"
-    prettier-plugin-organize-imports: "npm:^3.2.2"
+    prettier-plugin-organize-imports: "npm:^4.3.0"
     react: "npm:^18.3.1"
     react-aria: "npm:^3.20.0"
     react-calendly: "npm:^4.3.0"
@@ -52408,20 +52408,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier-plugin-organize-imports@npm:^3.2.2":
-  version: 3.2.2
-  resolution: "prettier-plugin-organize-imports@npm:3.2.2"
+"prettier-plugin-organize-imports@npm:^4.3.0":
+  version: 4.3.0
+  resolution: "prettier-plugin-organize-imports@npm:4.3.0"
   peerDependencies:
-    "@volar/vue-language-plugin-pug": ^1.0.4
-    "@volar/vue-typescript": ^1.0.4
     prettier: ">=2.0"
     typescript: ">=2.9"
+    vue-tsc: ^2.1.0 || 3
   peerDependenciesMeta:
-    "@volar/vue-language-plugin-pug":
+    vue-tsc:
       optional: true
-    "@volar/vue-typescript":
-      optional: true
-  checksum: 10/6f9d208d69df3e7abc5fd383a72ebb83e63d8c618463c9b375947a7ee6933bc3864e853a5e3bca6a14a11ba1a64d9229f73270af330b3e14f9193922816a7bf0
+  checksum: 10/ca2353d0f7dc1447b84826652a64a96db0c52960f9a9736a4798e5db37dee846b36258050b626bc5abadc00c863f974dd1524dabb989b3db780d88acd01ca04f
   languageName: node
   linkType: hard
 
